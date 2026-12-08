@@ -20,7 +20,9 @@ src_files = ["CLAUDE.md", "README.md"]
 src_exclude_dirs = "${generated_excludes}"
 
 [processor.checker.zspell]
-src_dirs = ["exercises"]
+src_dirs = ["exercises", "doc"]
+src_files = ["CLAUDE.md", "README.md"]
+src_exclude_dirs = "${generated_excludes}"
 
 # ─── python ──────────────────────────────────────────────────────────────────
 
